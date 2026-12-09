@@ -1,0 +1,36 @@
+﻿<ModifierDefs><List> 
+	<Modifier Name="Modifier_Item_LotusLucidumSoup" Type="Normal">
+		<DisplayName>灵芝莲子汤</DisplayName>
+		<Desc>提高精力，令人不易疲劳，维持三天。</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>1800</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="FatigueConsumeConstant" AddP="-0.5"/>
+			<li Name="FatigueRecoveryConstant" AddP="0.5"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="Modifier_Item_LotusSeedSoup" Type="Normal">
+		<DisplayName>莲子羹</DisplayName>
+		<Desc>安神养颜，可以提高全局工作效率四成，维持一天。</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>600</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="GlobalEfficiency" AddP="0.4"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="Modifier_Item_LotusFishSoup" Type="Normal">
+		<DisplayName>灵芝水鱼</DisplayName>
+		<Desc>令人步伐敏捷，维持一旬。</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>6000</Duration>
+		<Display>1</Display>
+		<Properties>
+			<li Name="MoveSpeed" AddP="0.9"/>
+		</Properties>
+	</Modifier>
+
+</List></ModifierDefs>

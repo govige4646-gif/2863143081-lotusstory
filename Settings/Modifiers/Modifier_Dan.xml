@@ -1,0 +1,163 @@
+<ModifierDefs><List>
+
+	<Modifier Name="DAN_Xinzhai" Type="Normal">
+		<DisplayName>天心素莲</DisplayName>
+		<Desc>降低心绪，心如止水。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="EmotionAmplificationFactor" AddP="-0.99"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Item_VeryPain" Type="Normal">
+		<DisplayName>幻梦幽莲</DisplayName>
+		<Desc>佩戴可体验世间的可怕痛苦。</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Sync>1</Sync>
+		<Display>1</Display>
+		<Properties>
+			
+		</Properties>
+		<Moods>
+			<li>Dan_Happiness</li>
+			<li>BaseExpect2</li>
+			<li>Magic1</li>
+			<li>Tool_PerfectWorld</li>
+			<li>Dan_LunHui1</li>
+			<li>Mood_LunHui_ShiYi</li>
+			<li>Mood_GreenBrothel</li>
+			
+			
+			<li>Temperature1</li>
+			<li>Temperature9</li>
+			<li>ClosedRoom</li>
+			<li>Pain1</li>
+			<li>Illusion2</li> <!--  可怕幻觉 -200-->
+			<li>Magic2</li>
+			<li>ZhenkongJie</li>
+			<li>BeKick</li>
+			<li>BeSale</li>			
+		</Moods>
+	</Modifier> 
+
+	
+	<Modifier Name="Dan_SkillLvMax" Type="Normal">
+		<DisplayName>五莲洗髓丹</DisplayName>
+		<Desc>提升五维及所有技能至满级</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>1000,1000,1000,1000,1000</BaseFive>
+		<Skills>
+			<li Name="SocialContact" Level="40"/>
+			<li Name="Fight" Level="40"/>
+			<li Name="Farming" Level="40"/>
+			<li Name="Medicine" Level="40"/>
+			<li Name="Cooking" Level="40"/>
+			<li Name="Building" Level="40"/>
+			<li Name="Manual" Level="40"/>
+			<li Name="Mining" Level="40"/>
+			<li Name="Art" Level="40"/>
+			<li Name="Qi" Level="40"/>
+			<li Name="DanQi" Level="40"/>
+			<li Name="DouFa" Level="40"/>
+			<li Name="SocialContact" LevelOver="20"/>
+			<li Name="Fight" LevelOver="20"/>
+			<li Name="Farming" LevelOver="20"/>
+			<li Name="Medicine" LevelOver="20"/>
+			<li Name="Cooking" LevelOver="20"/>
+			<li Name="Building" LevelOver="20"/>
+			<li Name="Manual" LevelOver="20"/>
+			<li Name="Mining" LevelOver="20"/>
+			<li Name="Art" LevelOver="20"/>
+			<li Name="Qi" LevelOver="20"/>
+			<li Name="DanQi" LevelOver="20"/>
+			<li Name="DouFa" LevelOver="20"/>
+		</Skills>
+	</Modifier>
+	
+	<Modifier Name="Dan_LLD" Type="Normal">
+		<DisplayName>莲芝御风丹</DisplayName>
+		<Desc>大幅增加历练速度。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="WorldMapFlySpeedAddP" AddV="20"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Dan_Byld" Type="Normal">
+		<DisplayName>本源莲心丹</DisplayName>
+		<Desc>从根本上增加灵气20000点，寿命千年，增加御器、法术、护体、阵法技能至40级。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" BAddV="20000"/>
+			<li Name="MaxAge" AddV="1000"/>
+		</Properties>
+		<Skills>
+			<li Name="Fabao" Level="20"/>
+			<li Name="FightSkill" Level="20"/>
+			<li Name="Barrier" Level="20"/>
+			<li Name="Zhen" Level="20"/>
+			<li Name="Fabao" LevelOver="20"/>
+			<li Name="FightSkill" LevelOver="20"/>
+			<li Name="Barrier" LevelOver="20"/>
+			<li Name="Zhen" LevelOver="20"/>
+		</Skills>
+	</Modifier> 
+	
+	<Modifier Name="Dan_Qianli" Type="Normal">
+		<DisplayName>潜云莲修丸</DisplayName>
+		<Desc>增加后天潜力与修炼速度。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="PotentialOfBasepracticeAddValue" AddV="100"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="20"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="Dan_Learn" Type="Normal">
+		<DisplayName>莲心见性丸</DisplayName>
+		<Desc>提高学习效率。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="IntelligenceSkillEXPConstant" AddP="20"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Dan_Digest" Type="Normal">
+		<DisplayName>莲台琴心丸</DisplayName>
+		<Desc>提精元转化率。</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NutritionConsumeConstant" AddP="4"/>
+			<li Name="NutritionToJingYuanK" AddV="0.01"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="DAN_AND_EV_zihmdmo" Type="Normal">
+		<DisplayName>遮天莲</DisplayName>
+		<Desc>遮蔽天道，永消天劫，可以真仙之身继续留存下界历练。</Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<SpecialFlags>
+			<li>FLAG_PRACTICEDIE</li>
+		</SpecialFlags>
+	</Modifier> 
+
+
+</List></ModifierDefs>

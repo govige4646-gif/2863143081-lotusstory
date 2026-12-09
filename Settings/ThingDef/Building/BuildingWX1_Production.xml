@@ -1,0 +1,147 @@
+﻿<ThingDefs><List>
+
+	<ThingDef Type="Building" Name="KitchenPlus" Parent="ProductionBase">
+	<ThingName>莲花炉灶</ThingName>	
+	<Desc>可以烹饪出仙莲子为主料的各种菜肴。</Desc>
+	<TexPath>res/Sprs/buildingnew/building_cooktop1a</TexPath>
+	<!--<TexScale>0.65</TexScale>-->
+	<SelectAble>1</SelectAble>	
+	<TexScale>1.15</TexScale>
+	<CastShadow>1</CastShadow>
+	<Beauty>1</Beauty>
+	<BlockLight>1</BlockLight>
+	<Collider>
+		<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+		<Data>
+		[1,1],
+		[7,1],
+		</Data>
+<!--		<Offset>
+			<x>-0.52</x>
+			<y>0.54</y>
+		</Offset>-->
+		<OffsetGroup>
+			<li><x>-0.45</x><y>-0.15</y></li><!--上-->
+			<li><x>-0.45</x><y>0.9</y></li><!--右-->
+			<li><x>0.45</x><y>1.1</y></li><!--下-->
+			<li><x>0.45</x><y>-0.1</y></li><!--左-->
+		</OffsetGroup>
+		<WorkOffset>
+			<li Index="0" X="0.8" Y="-0.07" Ang="1" Dir="Down"/>
+			<li Index="0" X="-0.12" Y="-0.35" Ang="1" Dir="Left"/>
+			<li Index="0" X="-0.82" Y="-0.2" Ang="1" Dir="Up"/>
+			<li Index="0" X="0" Y="0.82" Ang="1" Dir="Right"/>
+		</WorkOffset>
+	</Collider>
+
+	<Heat>
+		<Value>1</Value>
+		<Radius>1</Radius>
+		<RoomValue>30</RoomValue>
+		<Failing>0.3</Failing>
+		<FailRadius>1</FailRadius>
+	</Heat>
+	<Building>
+		<BePackage>1</BePackage>
+		<RoomKind>Kitchen</RoomKind>
+		<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+		<CanMakeRoom>0</CanMakeRoom>
+		<WorkAnimation>cook</WorkAnimation>
+		<WorkTexPath>res/Sprs/buildingnew/building_cooktop1b</WorkTexPath>
+		<Orientation>F,B,R</Orientation>
+		<BeMade>
+			<WorkToMake>50</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+			    <Stuff name = "Wood"/>
+				<Stuff name = "WoodBlock"/>
+			    <Stuff name = "Metal"/>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "Rock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>32</CostStuffCount>
+		</BeMade>
+		<SnowRenderData>
+			<x>2.9</x>
+			<y>3.75</y>
+			<z>1</z>
+		</SnowRenderData>
+		<Drive>
+			<StuffCategories>
+				<Stuff name = "Wood"/>
+				<Stuff name = "WoodBlock"/>
+			</StuffCategories>
+			<CostStuffCount>16</CostStuffCount>			
+			<Duration>0.05</Duration>
+			<DriveJustProdece>1</DriveJustProdece>
+			<RateMin>0</RateMin>
+			<RateMax>3</RateMax>
+		</Drive>
+		<ProducePriority>1</ProducePriority>
+		<ProduceKind>Cooking</ProduceKind>
+		<Produces>
+			<Produce>
+				<ThingDef>Item_Cake</ThingDef>
+				<Display>饼</Display>
+				<Count>8</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_Jerky</ThingDef>
+				<Display>肉干</Display>
+				<Count>8</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_PreservedFruit</ThingDef>
+				<Display>李氏龙涎果脯</Display>
+				<Count>1</Count>
+			</Produce>
+			
+			<Produce>
+				<ThingDef>Item_HomeFood</ThingDef>
+				<Display>家常菜</Display>
+				<Count>4</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_DeliciousFood</ThingDef>
+				<Display>佳肴</Display>
+				<Count>4</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_DelicacyFood</ThingDef>
+				<Display>珍馐</Display>
+				<Count>4</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_LotusSeedSoup</ThingDef>
+				<Display>莲子羹</Display>
+				<Count>5</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_LotusCake</ThingDef>
+				<Display>莲花酥</Display>
+				<Count>5</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_LotusLucidumSoup</ThingDef>
+				<Display>灵芝莲子汤</Display>
+				<Count>2</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_LotusFishSoup</ThingDef>
+				<Display>灵芝水鱼</Display>
+				<Count>2</Count>
+			</Produce>
+		</Produces>
+	</Building>
+	<Element>
+		<Kind>Huo</Kind>
+		<Value>4</Value>         
+		<Radius>2</Radius>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	</ThingDef>
+
+	
+</List></ThingDefs>

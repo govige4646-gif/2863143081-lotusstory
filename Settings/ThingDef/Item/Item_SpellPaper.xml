@@ -1,0 +1,30 @@
+<ThingDefs><List>
+
+
+<ThingDef Type="Item" Name="Item_LotusSpell" Parent="Item_SpellPaperLv3">
+	<ThingName>圣莲符</ThingName>
+	<TexPath>res\Sprs\object\object_fuzhou03a</TexPath>	
+	<Desc>以造化神莲结合神珀符炼制成的符纸，效用超过圣品神珀符纸许多。</Desc>
+	<Rate>15</Rate>
+	<Color>FF69B4</Color>
+	<Item Lable="SpellPaper" Kind="Practice">
+		<BeMade>
+			<WorkToMake>50</WorkToMake>
+			<Quality>100</Quality>			
+			<CostItems>
+				<Item name = "Item_SpellPaperLv3" count = "1"/>		
+				<Item name = "Item_Dan_Zaohua" count = "1"/>					
+			</CostItems>
+		</BeMade>
+	</Item>
+	<ProduceMode>
+        <ProduceBuildings>
+          <li>
+            <Building>CalligraphyTable</Building>
+            <Count>1</Count>
+          </li>
+        </ProduceBuildings>
+      </ProduceMode>
+</ThingDef>
+
+</List></ThingDefs>

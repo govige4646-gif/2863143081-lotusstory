@@ -1,0 +1,123 @@
+<DanFormulas><List>
+	<!--金莲御器丹-->
+	<Dan Name="Item_Dan_Fabao_Jin">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_Fabao_Jin</ItemName>
+		<Level>10</Level>
+		<SuccessRate>-0.4</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	<!--木莲御器丹-->
+	<Dan Name="Item_Dan_Fabao_Mu">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_Fabao_Mu</ItemName>
+		<Level>10</Level>
+		<SuccessRate>-0.4</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+		<!--水莲御器丹-->
+	<Dan Name="Item_Dan_Fabao_Shui">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_Fabao_Shui</ItemName>
+		<Level>10</Level>
+		<SuccessRate>-0.4</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+		<!--火莲御器丹-->
+	<Dan Name="Item_Dan_Fabao_Huo">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_Fabao_Huo</ItemName>
+		<Level>10</Level>
+		<SuccessRate>-0.4</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+		<!--土莲御器丹-->
+	<Dan Name="Item_Dan_Fabao_Tu">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_Fabao_Tu</ItemName>
+		<Level>10</Level>
+		<SuccessRate>-0.4</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+		<!--圣莲分神丹-->
+	<Dan Name="Item_Dan_LotusFenshen">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_LotusFenshen</ItemName>
+		<Level>10</Level>
+		<SuccessRate>-0.4</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	<!--本源莲心丹-->
+	<Dan Name="Item_Dan_Byld">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_Byld</ItemName>
+		<Level>10</Level>
+		<SuccessRate>-0.4</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	<!--五莲洗髓丹-->
+	<Dan Name="Item_SkillLvDrug">
+		<Normal>1</Normal>
+		<ItemName>Item_SkillLvDrug</ItemName>
+		<Level>10</Level>
+		<SuccessRate>-0.4</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	<!--莲芝御风丹-->
+	<Dan Name="Item_Dan_LLD">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_LLD</ItemName>
+		<Level>10</Level>
+		<SuccessRate>-0.4</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+	<!--潜云莲修丸-->
+	<Dan Name="Item_Dan_Qianli">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_Qianli</ItemName>
+		<Level>10</Level>
+		<SuccessRate>-0.4</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+	<!--莲心见性丸-->
+	<Dan Name="Item_Dan_Learn">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_Learn</ItemName>
+		<Level>10</Level>
+		<SuccessRate>-0.4</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	
+	<!--莲台琴心丸-->
+	<Dan Name="Item_Dan_Digest">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_Digest</ItemName>
+		<Level>10</Level>
+		<SuccessRate>-0.4</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+	<!--遮天莲-->
+	<Dan Name="Item_Dan_evth_zihmdmo">				
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_evth_zihmdmo</ItemName>
+		<Level>10</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+		<!--造化神莲-->
+	<Dan Name="Item_Dan_Zaohua">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_Zaohua</ItemName>
+		<Level>10</Level>
+		<SuccessRate>-0.4</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+
+
+</List></DanFormulas>

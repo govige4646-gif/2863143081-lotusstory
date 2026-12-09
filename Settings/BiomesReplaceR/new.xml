@@ -1,0 +1,55 @@
+<Defs><List>
+
+	<Def Name="HighLand">
+		<Terrain>
+			<li>
+				<From>ShallowWater</From>
+				<To>LingWater</To>
+				<Rate>1</Rate>
+			</li>
+			<li>
+				<From>DepthWater</From>
+				<To>LingWater</To>
+				<Rate>1</Rate>
+			</li>
+		</Terrain>
+		<Plant>
+			<li>
+				<From>Lotus</From>
+				<To>Tree_Xianlian</To>
+				<Rate>1000</Rate>
+			</li>
+			<li>
+				<From>Grass</From>
+				<ToList>
+					<li W="1" V="IceFlower1"/>
+				</ToList>
+				<Rate>0.7</Rate>
+				<RemoveIfNoNew>1</RemoveIfNoNew>
+			</li>
+			<li>
+				<From>LongGrass</From>
+				<ToList>
+					<li W="1" V="IceFlower1"/>
+				</ToList>
+				<Rate>0.7</Rate>
+				<RemoveIfNoNew>1</RemoveIfNoNew>
+			</li>
+			<li>
+				<From>TreeGinkgo</From>
+				<To>TreePine</To>
+				<Rate>0.5</Rate>
+			</li>
+			<li>
+				<From>TreePoplar</From>
+				<To>TreePine</To>
+				<Rate>0.5</Rate>
+			</li>
+			<li>
+				<From>TreePear</From>
+				<To>TreePine</To>
+				<Rate>0.5</Rate>
+			</li>
+		</Plant>
+	</Def>
+</List></Defs>

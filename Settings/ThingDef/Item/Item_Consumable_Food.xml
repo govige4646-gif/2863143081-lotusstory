@@ -1,0 +1,241 @@
+<ThingDefs><List>
+	
+	<ThingDef Type="Item" Name="Item_LotusCake" Parent="SimpleFoodBase">
+	<TexPath>Spr\Object\Hehuasu.png</TexPath>		
+	<ThingName>莲花酥</ThingName>
+	<Desc>用莲花瓣与面粉制成的面点制品，形如绽莲，香甜可口，可补充大量精元。</Desc>
+	<Tags>
+		<Tag Name="Food" Level="9"/>
+		<Tag Name="BowlFood" Level="1"/>
+	</Tags>	
+	<Beauty>9</Beauty>	
+	<Rate>9</Rate>	
+	<MaxStack>999</MaxStack>
+	<ElementKind>None</ElementKind>
+	<Item>
+		<FabaoSuffix>酥</FabaoSuffix>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<Food>
+			<EatDirectable>1</EatDirectable>
+			<Nutrition>90</Nutrition>
+			<Moods>
+				<li>WX_Eat4</li>
+			</Moods>
+			<Water>50</Water><!--饮水值-->
+			<PracticeNutrition>500</PracticeNutrition>
+			<FunAddion>10</FunAddion>
+		</Food>
+		<BeMaterial>
+			<RateWhenBeMain>8</RateWhenBeMain>
+		</BeMaterial>
+		<BeMade>
+			<WorkToMake>20</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+			<Condition>
+					<Skills>
+						<!--<Skill name = "sss" level="1"/>-->
+					</Skills>
+					<Researchs>
+						<!--<Research name = "sss" level="1"/>-->
+					</Researchs>
+			</Condition>
+			<StuffCategories></StuffCategories>
+			<CostStuffCount>0</CostStuffCount>
+			<CostItems>
+					<Item name = "Item_Flour" count = "5"/>
+					<Item name = "Item_LotusPetal" count = "20"/>
+			</CostItems>
+		</BeMade> 
+		<Rot>
+			<RotSpeed>0.003</RotSpeed>
+			<DaysToRotStart>50</DaysToRotStart>
+			<TempMin>0</TempMin>
+			<LingMax>0</LingMax>
+		</Rot> 
+	</Item>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_LotusSeedSoup" Parent="SimpleFoodBase">
+	<TexPath>Spr\Object\Lianzigeng.png</TexPath>		
+	<ThingName>莲子羹</ThingName>
+	<Desc>用仙莲子加入各种原料精心烹制, 安神养颜，可以提高全局工作效率四成，持续一天。</Desc>
+	<Tags>
+		<Tag Name="Food" Level="8"/>
+		<Tag Name="BowlFood" Level="1"/>
+	</Tags>	
+	<Beauty>9</Beauty>	
+	<Rate>8</Rate>	
+	<MaxStack>999</MaxStack>
+	<ElementKind>None</ElementKind>
+	<Item>
+		<FabaoSuffix>羹</FabaoSuffix>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<Elixir>
+			<Modifier>Modifier_Item_LotusSeedSoup</Modifier>
+		</Elixir>
+		<Food>
+			<EatDirectable>1</EatDirectable>
+			<Nutrition>50</Nutrition>
+			<Moods>
+				<li>WX_Eat3</li>
+			</Moods>
+			<Water>50</Water><!--饮水值-->
+			<PracticeNutrition>90</PracticeNutrition>
+			<FunAddion>10</FunAddion>
+		</Food>
+		<BeMaterial>
+			<RateWhenBeMain>8</RateWhenBeMain>
+		</BeMaterial>
+		<BeMade>
+			<WorkToMake>20</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+			<Condition>
+					<Skills>
+						<!--<Skill name = "sss" level="1"/>-->
+					</Skills>
+					<Researchs>
+						<!--<Research name = "sss" level="1"/>-->
+					</Researchs>
+			</Condition>
+			<StuffCategories>
+				<Stuff name = "Meat"/>
+				<Stuff name = "Ingredient"/>
+			</StuffCategories>
+			<CostStuffCount>10</CostStuffCount>
+			<CostItems>
+					<Item name = "Item_Water" count = "10"/>
+					<Item name = "Item_LotusSeed" count = "5"/>
+			</CostItems>
+		</BeMade>
+		<Rot>
+			<RotSpeed>0.003</RotSpeed>
+			<DaysToRotStart>50</DaysToRotStart>
+			<TempMin>0</TempMin>
+			<LingMax>0</LingMax>
+		</Rot> 
+	</Item>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_LotusLucidumSoup" Parent="SimpleFoodBase">
+	<TexPath>Spr\Object\Lingzhilianzi.png</TexPath>		
+	<ThingName>灵芝莲子汤</ThingName>
+	<Desc>用水灵芝与莲子共同烹饪，小火慢熬三个时辰方可得。食用可使人保持精力充沛，不觉疲劳，维持三天。</Desc>
+	<Tags>
+		<Tag Name="Food" Level="8"/>
+		<Tag Name="BowlFood" Level="1"/>
+	</Tags>	
+	<Beauty>9</Beauty>	
+	<Rate>8</Rate>	
+	<MaxStack>999</MaxStack>
+	<ElementKind>None</ElementKind>
+	<Item>
+		<FabaoSuffix>水</FabaoSuffix>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<Elixir>
+			<Modifier>Modifier_Item_LotusLucidumSoup</Modifier>
+		</Elixir>
+		<Food>
+			<EatDirectable>1</EatDirectable>
+			<Nutrition>50</Nutrition>
+			<Moods>
+				<li>WX_Eat5</li>
+			</Moods>
+			<Water>50</Water><!--饮水值-->
+			<PracticeNutrition>90</PracticeNutrition>
+			<FunAddion>10</FunAddion>
+		</Food>
+		<BeMaterial>
+			<RateWhenBeMain>8</RateWhenBeMain>
+		</BeMaterial>
+		<BeMade>
+			<WorkToMake>180</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+			<Condition>
+					<Skills>
+						<!--<Skill name = "sss" level="1"/>-->
+					</Skills>
+					<Researchs>
+						<!--<Research name = "sss" level="1"/>-->
+					</Researchs>
+			</Condition>
+			<StuffCategories></StuffCategories>
+			<CostStuffCount>0</CostStuffCount>
+			<CostItems>
+					<Item name = "Item_WaterLucidum" count = "1"/>
+					<Item name = "Item_LotusSeed" count = "20"/>
+			</CostItems>
+		</BeMade>
+		<Rot>
+			<RotSpeed>0.003</RotSpeed>
+			<DaysToRotStart>50</DaysToRotStart>
+			<TempMin>0</TempMin>
+			<LingMax>0</LingMax>
+		</Rot> 
+	</Item>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_LotusFishSoup" Parent="SimpleFoodBase">
+	<TexPath>Spr\Object\Lingzhishuiyu.png</TexPath>		
+	<ThingName>灵芝水鱼</ThingName>
+	<Desc>用水灵芝、莲子与各种鱼类共同烹饪，鲜香清心，食用后令人如鱼得水，步伐敏捷，持续一旬。</Desc>
+	<Tags>
+		<Tag Name="Food" Level="8"/>
+		<Tag Name="BowlFood" Level="1"/>
+	</Tags>	
+	<Beauty>9</Beauty>	
+	<Rate>8</Rate>	
+	<MaxStack>999</MaxStack>
+	<ElementKind>None</ElementKind>
+	<Item>
+		<FabaoSuffix>宝</FabaoSuffix>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<Elixir>
+			<Modifier>Modifier_Item_LotusFishSoup</Modifier>
+		</Elixir>
+		<Food>
+			<EatDirectable>1</EatDirectable>
+			<Nutrition>50</Nutrition>
+			<Moods>
+				<li>WX_Eat6</li>
+			</Moods>
+			<Water>50</Water><!--饮水值-->
+			<PracticeNutrition>90</PracticeNutrition>
+			<FunAddion>10</FunAddion>
+		</Food>
+		<BeMaterial>
+			<RateWhenBeMain>8</RateWhenBeMain>
+		</BeMaterial>
+		<BeMade>
+			<WorkToMake>40</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+			<Condition>
+					<Skills>
+						<!--<Skill name = "sss" level="1"/>-->
+					</Skills>
+					<Researchs>
+						<!--<Research name = "sss" level="1"/>-->
+					</Researchs>
+			</Condition>
+			<StuffCategories>
+				<Stuff name = "Meat"/>
+			</StuffCategories>
+			<CostStuffCount>5</CostStuffCount>
+			<CostItems>
+					<Item name = "Item_WaterLucidum" count = "1"/>
+					<Item name = "Item_LotusSeed" count = "5"/>
+			</CostItems>
+		</BeMade>
+		<Rot>
+			<RotSpeed>0.003</RotSpeed>
+			<DaysToRotStart>50</DaysToRotStart>
+			<TempMin>0</TempMin>
+			<LingMax>0</LingMax>
+		</Rot> 
+	</Item>
+	</ThingDef>
+		
+</List></ThingDefs>

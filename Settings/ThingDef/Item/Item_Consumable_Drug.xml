@@ -1,0 +1,814 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="Item_WaterLucidum" Parent="IngredientBase">
+	<ThingName>水灵芝</ThingName>
+	<TexPath>Spr\Object\Shuilingzhi.png</TexPath>	
+	<Desc>仙莲水域中伴生的菌类，不可直接服用，但是加工后有极高的药用价值。体修吞噬时有概率获得各种精华。</Desc>
+	<Rate>8</Rate>
+	<Beauty>8</Beauty>	
+	<MaxStack>999</MaxStack>
+	<Tags>
+		<Tag Name="Food" Level="8"/>
+	</Tags>
+	
+	<Item>
+		<PhysicalLables>
+			<li>Light1</li>
+			<li>LowDensity1</li>
+		</PhysicalLables>
+		<FabaoSuffix>灵芝</FabaoSuffix>
+		<BeMaterial>
+			<CostMultiplier>1</CostMultiplier>
+		</BeMaterial>
+		<Food>
+			<EatDirectable>0</EatDirectable><!--能否直接服用-->
+			<Nutrition>30</Nutrition><!--饱腹值-->
+			<Water>30</Water><!--饮水值-->
+			<PracticeNutrition>50</PracticeNutrition><!--精元值-->
+			<FunAddion>25</FunAddion>
+		</Food>
+		
+		<DevourDatas>
+				<li Name="Item_BodyPractice_Jin" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_Mu" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_Shui" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_Huo" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_Tu" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_TaiXu" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_XuanTian" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_JieMie" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_JiuYang" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_XuanYue" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_TaiYang" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_TaiYin" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_EXJin" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_EXMu" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_EXShui" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_EXHuo" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_EXTu" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_FengShuiLing" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_FengShuiSha" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_Chun" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_Xia" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_Qiu" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_Dong" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_YongYe" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_JiaoLongYuanJing" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_XiongFengYuanJing" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_ZhuLongYuanJing" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_GuShouJingXue" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_GuShouGuFen" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_DaYaoYuanJing" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_ShengMingLv1" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_ShengMingLv2" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_ShengMingLv3" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_SiWang" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_WuHui" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_XianDaoJingHua" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_XianSui" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_ShenSui" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_BaBao" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_WanDao" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_QiQing" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_ZhouTian" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_XuanYang" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_Jian" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_LingYu" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_WanGu" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_XuanCi" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_QiSha" Count="1" Rate="0.05"/>
+				<li Name="Item_BodyPractice_XuanYin" Count="1" Rate="0.05"/>
+			</DevourDatas>
+		<Rot>
+			<RotSpeed>0.15</RotSpeed>
+			<DaysToRotStart>30</DaysToRotStart>
+			<TempMin>0</TempMin>
+			<LingMax>0</LingMax>
+		</Rot>
+	</Item>
+	
+	<Element>
+			<Kind>Tu</Kind>
+			<Value>50</Value>      
+			<Radius>5</Radius>
+			<Failing>0</Failing>
+			<FailRadius>0</FailRadius>
+	</Element>
+	<Light>
+		<Value>15</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>1</Radius>
+		<Color>FFCF00FF</Color>
+	</Light>
+	</ThingDef>
+		
+	<ThingDef Type="Item" Name="Item_LotusSeed" Parent="IngredientBase">
+	<ThingName>莲子</ThingName>
+	<TexPath>Spr\Object\LotusSeed.png</TexPath>	
+	<Desc>仙莲所产的莲子，是珍贵的食材。体修吞噬时有很小概率获得各种精华。</Desc>
+	<Rate>5</Rate>
+	<Beauty>5</Beauty>	
+	<MaxStack>999</MaxStack>
+	<Tags>
+		<Tag Name="Food" Level="2"/>
+	</Tags>
+	
+	<Item>
+		<PhysicalLables>
+			<li>Light1</li>
+			<li>LowDensity1</li>
+		</PhysicalLables>
+		<FabaoSuffix>莲子</FabaoSuffix>
+		<BeMaterial>
+			<CostMultiplier>1</CostMultiplier>
+		</BeMaterial>
+		<Food>
+			<EatDirectable>0</EatDirectable><!--能否直接服用-->
+			<Nutrition>30</Nutrition><!--饱腹值-->
+			<Moods>
+				<li>WX_Eat2</li>
+			</Moods>
+			<Water>30</Water><!--饮水值-->
+			<PracticeNutrition>50</PracticeNutrition><!--精元值-->
+			<FunAddion>25</FunAddion>
+		</Food>
+		<DevourDatas>
+				<li Name="Item_BodyPractice_Jin" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_Mu" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_Shui" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_Huo" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_Tu" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_TaiXu" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_XuanTian" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_JieMie" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_JiuYang" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_XuanYue" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_TaiYang" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_TaiYin" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_EXJin" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_EXMu" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_EXShui" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_EXHuo" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_EXTu" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_FengShuiLing" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_FengShuiSha" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_Chun" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_Xia" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_Qiu" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_Dong" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_YongYe" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_JiaoLongYuanJing" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_XiongFengYuanJing" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_ZhuLongYuanJing" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_GuShouJingXue" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_GuShouGuFen" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_DaYaoYuanJing" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_ShengMingLv1" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_ShengMingLv2" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_ShengMingLv3" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_SiWang" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_WuHui" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_XianDaoJingHua" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_XianSui" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_ShenSui" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_BaBao" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_WanDao" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_QiQing" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_ZhouTian" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_XuanYang" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_Jian" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_LingYu" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_WanGu" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_XuanCi" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_QiSha" Count="1" Rate="0.01"/>
+				<li Name="Item_BodyPractice_XuanYin" Count="1" Rate="0.01"/>
+			</DevourDatas>
+		<Rot>
+			<RotSpeed>0.15</RotSpeed>
+			<DaysToRotStart>30</DaysToRotStart>
+			<TempMin>0</TempMin>
+			<LingMax>0</LingMax>
+		</Rot>
+	</Item>
+	
+	<Element>
+			<Kind>Shui</Kind>
+			<Value>50</Value>      
+			<Radius>5</Radius>
+			<Failing>0</Failing>
+			<FailRadius>0</FailRadius>
+	</Element>
+	<Light>
+		<Value>15</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>1</Radius>
+		<Color>FFCF00FF</Color>
+	</Light>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_LotusPetal" Parent="IngredientBase">
+	<ThingName>仙莲瓣</ThingName>
+	<TexPath>Spr\Object\Lianban.png</TexPath>	
+	<Desc>将珍贵的五行及无属性仙莲提取精华后留下的花瓣，可以制药及烹饪，也可作为灵宠的地鲜类高级食物。体修吞噬时有小概率获得各种精华。</Desc>
+	<Rate>8</Rate>
+	<Beauty>8</Beauty>	
+	<MaxStack>999</MaxStack>
+	<Tags>
+		<Tag Name="Food" Level="8"/>
+	</Tags>
+	
+	<Item>
+		<PhysicalLables>
+			<li>Light1</li>
+			<li>LowDensity1</li>
+		</PhysicalLables>
+		<FabaoSuffix>瓣</FabaoSuffix>
+		<BeMaterial>
+			<CostMultiplier>1</CostMultiplier>
+		</BeMaterial>
+		<Food>
+			<EatDirectable>0</EatDirectable><!--能否直接服用-->
+			<Nutrition>30</Nutrition><!--饱腹值-->
+			<Water>30</Water><!--饮水值-->
+			<Moods>
+				<li>WX_Eat1</li>
+			</Moods>
+			<PracticeNutrition>50</PracticeNutrition><!--精元值-->
+			<FunAddion>25</FunAddion>
+		</Food>
+		
+		<DevourDatas>
+				<li Name="Item_BodyPractice_Jin" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_Mu" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_Shui" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_Huo" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_Tu" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_TaiXu" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_XuanTian" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_JieMie" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_JiuYang" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_XuanYue" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_TaiYang" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_TaiYin" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_EXJin" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_EXMu" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_EXShui" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_EXHuo" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_EXTu" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_FengShuiLing" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_FengShuiSha" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_Chun" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_Xia" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_Qiu" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_Dong" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_YongYe" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_JiaoLongYuanJing" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_XiongFengYuanJing" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_ZhuLongYuanJing" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_GuShouJingXue" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_GuShouGuFen" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_DaYaoYuanJing" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_ShengMingLv1" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_ShengMingLv2" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_ShengMingLv3" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_SiWang" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_WuHui" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_XianDaoJingHua" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_XianSui" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_ShenSui" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_BaBao" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_WanDao" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_QiQing" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_ZhouTian" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_XuanYang" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_Jian" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_LingYu" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_WanGu" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_XuanCi" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_QiSha" Count="1" Rate="0.02"/>
+				<li Name="Item_BodyPractice_XuanYin" Count="1" Rate="0.02"/>
+		</DevourDatas>
+		<Rot>
+			<RotSpeed>0.15</RotSpeed>
+			<DaysToRotStart>30</DaysToRotStart>
+			<TempMin>0</TempMin>
+			<LingMax>0</LingMax>
+		</Rot>
+	</Item>
+	
+	<Element>
+			<Kind>Shui</Kind>
+			<Value>50</Value>      
+			<Radius>5</Radius>
+			<Failing>0</Failing>
+			<FailRadius>0</FailRadius>
+	</Element>
+	<Light>
+		<Value>15</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>1</Radius>
+		<Color>FFCF00FF</Color>
+	</Light>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_LotusFlower_Jin">
+	<ThingName>金仙莲</ThingName>
+	<TexPath>Spr\Object\JinLotusFlower.png</TexPath>
+	<Desc>仙莲偶然间与金灵共鸣变异产生的莲花，富含灵力且可以聚灵。可炼制为法宝。</Desc>
+	<Rate>10</Rate>
+	<Beauty>10</Beauty>	
+	<MaxStack>999</MaxStack>	
+	<ElementKind>Jin</ElementKind>
+	<Item Lable="Drug">
+		<Prices>
+			<TalkType>1</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="3000" FriendPoint="2"/>
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="5000" />
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="500" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<FabaoSuffix>莲台</FabaoSuffix>
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+		<Elixir>
+			<Ling>500000</Ling>
+		</Elixir>
+		<BeMaterial>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>8</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>12</ElementPowerWhenBeMain>
+			<LingNumberRate>0.45</LingNumberRate>
+		</BeMaterial>
+	</Item>
+	<Ling>
+			<AddionLing>90</AddionLing>
+			<AddionRadius>4</AddionRadius>
+			<AddionFailing>0.6</AddionFailing>
+			<AddionFailRadius>1</AddionFailRadius>
+			
+			<Attenuation>0.1</Attenuation>
+			<Absorption>0.8</Absorption>
+			<Accommodate>40</Accommodate>
+	</Ling>
+	<Light>
+		<Value>15</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>1</Radius>
+		<Color>FFCF00FF</Color>
+	</Light>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_LotusFlower_Mu">
+	<ThingName>木仙莲</ThingName>
+	<TexPath>Spr\Object\MuLotusFlower.png</TexPath>
+	<Desc>仙莲偶然间与木灵共鸣变异产生的莲花，富含灵力且可以聚灵。可炼制为法宝。</Desc>
+	<Rate>10</Rate>
+	<Beauty>10</Beauty>	
+	<MaxStack>999</MaxStack>	
+	<ElementKind>Mu</ElementKind>
+	<Item Lable="Drug">
+		<Prices>
+			<TalkType>1</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="3000" FriendPoint="2"/>
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="5000" />
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="500" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<FabaoSuffix>莲台</FabaoSuffix>
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+		<Elixir>
+			<Ling>500000</Ling>
+		</Elixir>
+		<BeMaterial>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>8</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>12</ElementPowerWhenBeMain>
+			<LingNumberRate>0.45</LingNumberRate>
+		</BeMaterial>
+	</Item>
+	<Ling>
+			<AddionLing>90</AddionLing>
+			<AddionRadius>4</AddionRadius>
+			<AddionFailing>0.6</AddionFailing>
+			<AddionFailRadius>1</AddionFailRadius>
+			
+			<Attenuation>0.1</Attenuation>
+			<Absorption>0.8</Absorption>
+			<Accommodate>40</Accommodate>
+	</Ling>
+	<Light>
+		<Value>15</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>1</Radius>
+		<Color>FFCF00FF</Color>
+	</Light>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_LotusFlower_Shui">
+	<ThingName>水仙莲</ThingName>
+	<TexPath>Spr\Object\ShuiLotusFlower.png</TexPath>
+	<Desc>仙莲偶然间与水灵共鸣变异产生的莲花，富含灵力且可以聚灵。可炼制为法宝。</Desc>
+	<Rate>10</Rate>
+	<Beauty>10</Beauty>	
+	<MaxStack>999</MaxStack>	
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Drug">
+		<Prices>
+			<TalkType>1</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="3000" FriendPoint="2"/>
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="5000" />
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="500" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<FabaoSuffix>莲台</FabaoSuffix>
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+		<Elixir>
+			<Ling>500000</Ling>
+		</Elixir>
+		<BeMaterial>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>8</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>12</ElementPowerWhenBeMain>
+			<LingNumberRate>0.45</LingNumberRate>
+		</BeMaterial>
+	</Item>
+	<Ling>
+		<AddionLing>90</AddionLing>
+		<AddionRadius>4</AddionRadius>
+		<AddionFailing>0.6</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>40</Accommodate>
+	</Ling>
+	<Light>
+		<Value>15</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>1</Radius>
+		<Color>FFCF00FF</Color>
+	</Light>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_LotusFlower_Huo">
+	<ThingName>火仙莲</ThingName>
+	<TexPath>Spr\Object\HuoLotusFlower.png</TexPath>
+	<Desc>仙莲偶然间与火灵共鸣变异产生的莲花，富含灵力且可以聚灵。可炼制为法宝。</Desc>
+	<Rate>10</Rate>
+	<Beauty>10</Beauty>	
+	<MaxStack>999</MaxStack>	
+	<ElementKind>Huo</ElementKind>
+	<Item Lable="Drug">
+		<Prices>
+			<TalkType>1</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="3000" FriendPoint="2"/>
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="5000" />
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="500" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<FabaoSuffix>莲台</FabaoSuffix>
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+		<Elixir>
+			<Ling>500000</Ling>
+		</Elixir>
+		<BeMaterial>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>8</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>12</ElementPowerWhenBeMain>
+			<LingNumberRate>0.45</LingNumberRate>
+		</BeMaterial>
+	</Item>
+	<Ling>
+		<AddionLing>90</AddionLing>
+		<AddionRadius>4</AddionRadius>
+		<AddionFailing>0.6</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>40</Accommodate>
+	</Ling>
+	<Light>
+		<Value>15</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>1</Radius>
+		<Color>FFCF00FF</Color>
+	</Light>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="Item_LotusFlower_Tu">
+	<ThingName>土仙莲</ThingName>
+	<TexPath>Spr\Object\TuLotusFlower.png</TexPath>
+	<Desc>仙莲偶然间与土灵共鸣变异产生的莲花，富含灵力且可以聚灵。可炼制为法宝。</Desc>
+	<Rate>10</Rate>
+	<Beauty>10</Beauty>	
+	<MaxStack>999</MaxStack>	
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="Drug">
+		<Prices>
+			<TalkType>1</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="3000" FriendPoint="2"/>
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="5000" />
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="500" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<FabaoSuffix>莲台</FabaoSuffix>
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+		<Elixir>
+			<Ling>500000</Ling>
+		</Elixir>
+		<BeMaterial>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>8</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>12</ElementPowerWhenBeMain>
+			<LingNumberRate>0.45</LingNumberRate>
+		</BeMaterial>
+	</Item>
+	<Ling>
+		<AddionLing>90</AddionLing>
+		<AddionRadius>4</AddionRadius>
+		<AddionFailing>0.6</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>40</Accommodate>
+	</Ling>
+	<Light>
+		<Value>15</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>1</Radius>
+		<Color>FFCF00FF</Color>
+	</Light>
+	</ThingDef>
+
+
+	<ThingDef Type="Item" Name="Item_LotusFlower">
+	<ThingName>灵仙莲</ThingName>
+	<TexPath>Spr\Object\LotusFlower.png</TexPath>
+	<Desc>仙莲偶然间灵源共鸣变异产生的莲花，富含灵力且可以聚灵。可炼制为法宝。</Desc>
+	<Rate>10</Rate>
+	<Beauty>10</Beauty>	
+	<MaxStack>999</MaxStack>	
+	<ElementKind>None</ElementKind>
+	<Item Lable="Drug">
+		<Prices>
+			<TalkType>1</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="3000" FriendPoint="2"/>
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="5000" />
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="500" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<FabaoSuffix>莲台</FabaoSuffix>
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+		<Elixir>
+			<Ling>500000</Ling>
+		</Elixir>
+		<BeMaterial>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>8</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>12</ElementPowerWhenBeMain>
+			<LingNumberRate>0.45</LingNumberRate>
+		</BeMaterial>
+	</Item>
+	<Ling>
+		<AddionLing>90</AddionLing>
+		<AddionRadius>4</AddionRadius>
+		<AddionFailing>0.6</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>40</Accommodate>
+	</Ling>
+	<Light>
+		<Value>15</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>1</Radius>
+		<Color>FFCF00FF</Color>
+	</Light>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_LotusFlower_Yin">
+	<ThingName>幻梦幽莲</ThingName>
+	<TexPath>Spr\Object\YinLian.png</TexPath>
+	<Desc>仙莲偶然间灵源共鸣变异产生的极阴莲花，可织就无数噩梦，使人体味各种痛不欲生的情绪。可炼制为法宝。</Desc>
+	<Rate>12</Rate>
+	<Beauty>15</Beauty>	
+	<MaxStack>999</MaxStack>	
+	<ElementKind>None</ElementKind>
+	<Item Lable="Drug">
+		<Prices>
+			<TalkType>1</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="5000" FriendPoint="5"/>
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="5000" />
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="500" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<FabaoSuffix>莲台</FabaoSuffix>
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+			<li>GreatThing_Attack</li>
+		</PhysicalLables>
+		<Elixir>
+			<Ling>500000</Ling>
+		</Elixir>
+		<Equip>
+				<ToolModifier>Item_VeryPain</ToolModifier>
+		</Equip>
+		<BeMaterial>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>8</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>12</ElementPowerWhenBeMain>
+			<LingNumberRate>0.45</LingNumberRate>
+		</BeMaterial>
+	</Item>
+	<Ling>
+		<AddionLing>90</AddionLing>
+		<AddionRadius>4</AddionRadius>
+		<AddionFailing>0.6</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>40</Accommodate>
+	</Ling>
+	<Heat>
+		<Value>-300</Value>
+		<Radius>5</Radius>
+		<RoomValue>-900</RoomValue>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+	</Heat>
+	<Light>
+		<Value>15</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>1</Radius>
+		<Color>FFCF00FF</Color>
+	</Light>
+	</ThingDef>	
+
+	<ThingDef Type="Item" Name="Item_LotusFlower_Yang">
+	<ThingName>天心素莲</ThingName>
+	<TexPath>Spr\Object\YangLian.png</TexPath>
+	<Desc>仙莲偶然间灵源共鸣变异产生的极阳莲花，可使人心如止水，不再受任何情绪左右。可炼制为法宝。</Desc>
+	<Rate>12</Rate>
+	<Beauty>15</Beauty>	
+	<MaxStack>999</MaxStack>	
+	<ElementKind>None</ElementKind>
+	<Item Lable="Drug">
+		<Prices>
+			<TalkType>1</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="5000" FriendPoint="5"/>
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="5000" />
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="500" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<FabaoSuffix>莲台</FabaoSuffix>
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+			<li>GreatThing_Attack</li>
+		</PhysicalLables>
+		<Elixir>
+			<Ling>500000</Ling>
+		</Elixir>
+		<Equip>
+				<ToolModifier>DAN_Xinzhai</ToolModifier>
+		</Equip> 
+		<BeMaterial>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>8</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>12</ElementPowerWhenBeMain>
+			<LingNumberRate>0.45</LingNumberRate>
+		</BeMaterial>
+	</Item>
+	<Ling>
+		<AddionLing>90</AddionLing>
+		<AddionRadius>4</AddionRadius>
+		<AddionFailing>0.6</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>40</Accommodate>
+	</Ling>
+	<Heat>
+		<Value>-300</Value>
+		<Radius>5</Radius>
+		<RoomValue>-900</RoomValue>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+	</Heat>
+	<Light>
+		<Value>15</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>1</Radius>
+		<Color>FFCF00FF</Color>
+	</Light>
+	</ThingDef>		
+</List></ThingDefs>

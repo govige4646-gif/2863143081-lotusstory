@@ -1,0 +1,58 @@
+<MoodDefs><List>
+	<Mood Name="WX_Eat1">
+		<DisplayName>美味的莲瓣</DisplayName>
+		<Desc>吃了美味的莲瓣</Desc>
+		<StoryDesc>因为吃了美味的莲瓣，很开心。</StoryDesc>
+		<MaxStack>5</MaxStack>
+		<StackRatio>0.4</StackRatio>
+		<Value>15</Value>
+		<Duration>1</Duration>
+	</Mood>
+	
+	<Mood Name="WX_Eat2">
+		<DisplayName>美味的莲子</DisplayName>
+		<Desc>吃了美味的莲子</Desc>
+		<StoryDesc>因为吃了美味的莲子，很开心。</StoryDesc>
+		<MaxStack>5</MaxStack>
+		<StackRatio>0.4</StackRatio>
+		<Value>15</Value>
+		<Duration>1</Duration>
+	</Mood>
+	<Mood Name="WX_Eat3">
+		<DisplayName>美味的莲子羹</DisplayName>
+		<Desc>吃了美味的莲子羹</Desc>
+		<StoryDesc>因为吃了美味的莲子羹，非常开心。</StoryDesc>
+		<MaxStack>5</MaxStack>
+		<StackRatio>0.5</StackRatio>
+		<Value>15</Value>
+		<Duration>1</Duration>
+	</Mood>
+	<Mood Name="WX_Eat4">
+		<DisplayName>美味的莲花酥</DisplayName>
+		<Desc>吃了美味的莲花酥</Desc>
+		<StoryDesc>因为吃了美味的莲花酥，非常开心。</StoryDesc>
+		<MaxStack>5</MaxStack>
+		<StackRatio>0.6</StackRatio>
+		<Value>25</Value>
+		<Duration>1</Duration>
+	</Mood>
+	<Mood Name="WX_Eat5">
+		<DisplayName>美味的灵芝莲子汤</DisplayName>
+		<Desc>吃了美味的灵芝莲子汤</Desc>
+		<StoryDesc>因为吃了美味的灵芝莲子汤，很开心。</StoryDesc>
+		<MaxStack>5</MaxStack>
+		<StackRatio>0.4</StackRatio>
+		<Value>15</Value>
+		<Duration>1</Duration>
+	</Mood>
+	<Mood Name="WX_Eat6">
+		<DisplayName>美味的灵芝水鱼</DisplayName>
+		<Desc>吃了美味的灵芝水鱼</Desc>
+		<StoryDesc>因为吃了美味的灵芝水鱼，很开心。</StoryDesc>
+		<MaxStack>5</MaxStack>
+		<StackRatio>0.4</StackRatio>
+		<Value>15</Value>
+		<Duration>1</Duration>
+	</Mood>
+
+</List></MoodDefs>

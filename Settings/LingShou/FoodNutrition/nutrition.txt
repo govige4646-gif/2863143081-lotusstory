@@ -1,0 +1,8 @@
+DefName	Type	Lv	NeiDan	ShuFa	QiGan	HuTi	LingZhi	Fat	Strong	HungryNeed	FoodAdd	DeclineSec	Modifier
+Item_LotusSeed	JiaGuo	2	0	0	0	0	12	0	0	40	0	600	
+Item_WaterLucidum	XiangXun	2	0	0	5	0	0	-1	0	25	0	600	
+Item_LotusPetal	DiXian	2	0	9	0	0	0	0	-1	55	0	600
+Item_LotusSeedSoup	ShuShi	2	0	0	0	15	0	1	0	85	0	600	Modifier_Item_LotusSeedSoup
+Item_LotusLucidumSoup	ShuShi	2	0	0	0	15	0	1	0	85	0	600	Modifier_Item_LotusLucidumSoup
+Item_LotusFishSoup	ShuShi	2	0	0	0	15	0	1	0	85	0	600	Modifier_Item_LotusFishSoup
+Item_LotusCake	ShuShi	2	0	0	0	15	0	1	0	85	0	600	

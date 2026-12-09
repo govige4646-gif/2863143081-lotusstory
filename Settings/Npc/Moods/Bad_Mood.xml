@@ -1,0 +1,72 @@
+<MoodDefs><List>
+	<Mood Name="Temperature9" Group="Temperature">
+		<DisplayName>炙热</DisplayName>
+		<Desc>让人崩溃的高温，要被热死了。</Desc>
+		<StoryDesc>正被热到意识模糊</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<Value>-40</Value>
+		<Duration>0</Duration>
+	</Mood>
+	<Mood Name="Temperature1" Group="Temperature">
+		<DisplayName>极寒</DisplayName>
+		<Desc>超出极限的冷，要被冻死了。</Desc>
+		<StoryDesc>正被冻到神志不清</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<Value>-40</Value>
+		<Duration>0</Duration>
+	</Mood>
+	<Mood Name="ClosedRoom">
+		<DisplayName>出不去</DisplayName>
+		<Desc>这个房间没有门，我被困住了！</Desc>
+		<StoryDesc>正因自己被困到房间里而怒发冲冠</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<Value>-40</Value>
+		<Duration>-1</Duration>
+		<Deepen>2400</Deepen>
+		<DeeponMax>4</DeeponMax>
+	</Mood>
+	<Mood Name="Pain1" Group="Pain">
+		<DisplayName>痛不欲生</DisplayName>
+		<Desc>怎么会这么痛苦，我不如昏过去算了……</Desc>
+		<StoryDesc>正因为剧痛而哀嚎,正被痛的死去活来,正被痛的翻来覆去</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<Value>-40</Value>
+		<Duration>0</Duration>
+	</Mood>
+	<Mood Name="Illusion2">
+		<DisplayName>可怕幻觉</DisplayName>
+		<Desc>呃，太恶心了！</Desc>
+		<StoryDesc>看见了诡异的事物，他人无法得知</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<StackRatio>1.4</StackRatio>
+		<Value>-200</Value>
+		<Duration>-1</Duration>
+	</Mood>
+	<Mood Name="Magic2">
+		<DisplayName>巨大悲痛</DisplayName>
+		<Desc>毫无来由的极度的悲痛。</Desc>
+		<StoryDesc>不知道怎么回事，十分悲痛</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<StackRatio>1</StackRatio>
+		<Value>-40</Value>
+		<Duration>0.4</Duration>
+	</Mood>
+	
+	<Mood Name="ZhenkongJie">
+		<DisplayName>真空劫</DisplayName>
+		<Desc>感觉被心情掏空</Desc>
+		<StoryDesc>正因身处真空劫中而觉得不安</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<StackRatio>1</StackRatio>
+		<Value>-40</Value>
+		<Duration>-1</Duration>
+	</Mood>
+	<Mood Name="BeSale">
+		<DisplayName>被赠送</DisplayName>
+		<Desc>我做错了什么，为什么要这样对我？</Desc>
+		<StoryDesc>正因被赠送而感到沮丧</StoryDesc>
+		<MaxStack>1</MaxStack>
+		<Value>-100</Value>
+		<Duration>10</Duration>
+	</Mood>
+</List></MoodDefs>		

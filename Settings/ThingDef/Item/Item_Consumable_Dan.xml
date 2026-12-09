@@ -1,0 +1,653 @@
+<ThingDefs><List>	
+
+	<ThingDef Type="Item" Name="Item_Dan_Fabao_Jin" Parent="DanBase">
+		<MaxStack>1</MaxStack>
+		<ThingName>金莲御器丹</ThingName>
+		<TexPath>Spr\Object\Jinyuqi.png</TexPath>
+		<Desc>以金仙莲炼制的灵丹，服用可将其炼化为两道分神，额外驾驭一件法宝。只有第一次服用有效。</Desc>	
+		<Rate>12</Rate>	
+		<Beauty>25</Beauty>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Dan">
+			<Prices>
+				<TalkType>1</TalkType>
+				<BaseCount>1</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="5000" FriendPoint="5"/>
+					<SalePrice Value="2500" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="10000" />
+					<SalePrice Value="2500" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="2500" />
+					<SalePrice Value="0" />
+				</li>
+			</Prices>
+			<NotFengshuiItem>0</NotFengshuiItem>
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+			<Elixir>
+				<GodSoulCount>2</GodSoulCount>
+				<Modifier>Modifier_Item_Dan_FabaoNumAdd</Modifier>
+				<Fesistance>0</Fesistance>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>5400</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LotusFlower_Jin" count = "2"/>
+					<Item name = "Item_LotusPetal" count = "5"/>
+					<Item name = "Item_LotusSeed" count = "36"/>
+					<Item name = "Item_WaterLucidum" count = "2"/>
+					<Item name = "Item_LingCrystal" count = "20"/>					
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>Jin</Kind>
+			<Value>25</Value> 
+		</Element>
+	</ThingDef>
+	
+		<ThingDef Type="Item" Name="Item_Dan_Fabao_Mu" Parent="DanBase">
+		<MaxStack>1</MaxStack>
+		<ThingName>木莲御器丹</ThingName>
+		<TexPath>Spr\Object\Muyuqi.png</TexPath>
+		<Desc>以木仙莲炼制的灵丹，服用可将其炼化为两道分神，额外驾驭一件法宝。只有第一次服用有效。</Desc>	
+		<Rate>12</Rate>	
+		<Beauty>25</Beauty>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Dan">
+			<Prices>
+				<TalkType>1</TalkType>
+				<BaseCount>1</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="5000" FriendPoint="5"/>
+					<SalePrice Value="2500" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="10000" />
+					<SalePrice Value="2500" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="2500" />
+					<SalePrice Value="0" />
+				</li>
+			</Prices>
+			<NotFengshuiItem>0</NotFengshuiItem>
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+			<Elixir>
+				<GodSoulCount>2</GodSoulCount>
+				<Modifier>Modifier_Item_Dan_FabaoNumAdd</Modifier>
+				<Fesistance>0</Fesistance>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>5400</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LotusFlower_Mu" count = "2"/>
+					<Item name = "Item_LotusPetal" count = "5"/>
+					<Item name = "Item_LotusSeed" count = "36"/>
+					<Item name = "Item_WaterLucidum" count = "2"/>
+					<Item name = "Item_LingCrystal" count = "20"/>					
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>Mu</Kind>
+			<Value>25</Value> 
+		</Element>
+	</ThingDef>
+	
+		<ThingDef Type="Item" Name="Item_Dan_Fabao_Shui" Parent="DanBase">
+		<MaxStack>1</MaxStack>
+		<ThingName>水莲御器丹</ThingName>
+		<TexPath>Spr\Object\Shuiyuqi.png</TexPath>
+		<Desc>以水仙莲炼制的灵丹，服用可将其炼化为两道分神，额外驾驭一件法宝。只有第一次服用有效。</Desc>	
+		<Rate>12</Rate>	
+		<Beauty>25</Beauty>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Dan">
+			<Prices>
+				<TalkType>1</TalkType>
+				<BaseCount>1</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="5000" FriendPoint="5"/>
+					<SalePrice Value="2500" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="10000" />
+					<SalePrice Value="2500" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="2500" />
+					<SalePrice Value="0" />
+				</li>
+			</Prices>
+			<NotFengshuiItem>0</NotFengshuiItem>
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+			<Elixir>
+				<GodSoulCount>2</GodSoulCount>
+				<Modifier>Modifier_Item_Dan_FabaoNumAdd</Modifier>
+				<Fesistance>0</Fesistance>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>5400</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LotusFlower_Shui" count = "2"/>
+					<Item name = "Item_LotusPetal" count = "5"/>
+					<Item name = "Item_LotusSeed" count = "36"/>
+					<Item name = "Item_WaterLucidum" count = "2"/>
+					<Item name = "Item_LingCrystal" count = "20"/>					
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>Shui</Kind>
+			<Value>25</Value> 
+		</Element>
+	</ThingDef>
+	
+		<ThingDef Type="Item" Name="Item_Dan_Fabao_Huo" Parent="DanBase">
+		<MaxStack>1</MaxStack>
+		<ThingName>火莲御器丹</ThingName>
+		<TexPath>Spr\Object\Huoyuqi.png</TexPath>
+		<Desc>以火仙莲炼制的灵丹，服用可将其炼化为两道分神，额外驾驭一件法宝。只有第一次服用有效。</Desc>	
+		<Rate>12</Rate>	
+		<Beauty>25</Beauty>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Dan">
+			<Prices>
+				<TalkType>1</TalkType>
+				<BaseCount>1</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="5000" FriendPoint="5"/>
+					<SalePrice Value="2500" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="10000" />
+					<SalePrice Value="2500" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="2500" />
+					<SalePrice Value="0" />
+				</li>
+			</Prices>
+			<NotFengShuiItem>0</NotFengShuiItem>
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+			<Elixir>
+				<GodSoulCount>2</GodSoulCount>
+				<Modifier>Modifier_Item_Dan_FabaoNumAdd</Modifier>
+				<Fesistance>0</Fesistance>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>5400</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LotusFlower_Huo" count = "2"/>
+					<Item name = "Item_LotusPetal" count = "5"/>
+					<Item name = "Item_LotusSeed" count = "36"/>
+					<Item name = "Item_WaterLucidum" count = "2"/>
+					<Item name = "Item_LingCrystal" count = "20"/>					
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>Huo</Kind>
+			<Value>25</Value> 
+		</Element>
+	</ThingDef>
+	
+		<ThingDef Type="Item" Name="Item_Dan_Fabao_Tu" Parent="DanBase">
+		<MaxStack>1</MaxStack>
+		<ThingName>土莲御器丹</ThingName>
+		<TexPath>Spr\Object\Tuyuqi.png</TexPath>
+		<Desc>以土仙莲炼制的灵丹，服用可将其炼化为两道分神，额外驾驭一件法宝。只有第一次服用有效。</Desc>	
+		<Rate>12</Rate>	
+		<Beauty>25</Beauty>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Dan">
+			<Prices>
+				<TalkType>1</TalkType>
+				<BaseCount>1</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="5000" FriendPoint="5"/>
+					<SalePrice Value="2500" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="10000" />
+					<SalePrice Value="2500" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="2500" />
+					<SalePrice Value="0" />
+				</li>
+			</Prices>
+			<NotFengShuiItem>0</NotFengShuiItem>
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+			<Elixir>
+				<GodSoulCount>2</GodSoulCount>
+				<Modifier>Modifier_Item_Dan_FabaoNumAdd</Modifier>
+				<Fesistance>0</Fesistance>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>5400</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LotusFlower_Tu" count = "2"/>
+					<Item name = "Item_LotusPetal" count = "5"/>
+					<Item name = "Item_LotusSeed" count = "36"/>
+					<Item name = "Item_WaterLucidum" count = "2"/>
+					<Item name = "Item_LingCrystal" count = "20"/>					
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>Tu</Kind>
+			<Value>25</Value> 
+		</Element>
+	</ThingDef>
+	
+		<ThingDef Type="Item" Name="Item_Dan_LotusFenshen" Parent="DanBase">
+		<MaxStack>1</MaxStack>
+		<ThingName>圣莲分神丹</ThingName>
+		<TexPath>Spr\Object\Fenshen.png</TexPath>
+		<Desc>使用无属性灵仙莲重演鸿蒙初开时的天地造化之力，演化出十道元神。此丹一生只能服用一次，只有元神期修为服用才有效。</Desc>	
+		<Rate>12</Rate>	
+		<Beauty>15</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<Prices>
+				<TalkType>1</TalkType>
+				<BaseCount>1</BaseCount>
+				<li PriceTag="School">				<!-- 门派 -->
+					<BuyPrice Value="5000" FriendPoint="5"/>
+					<SalePrice Value="1000" />
+				</li>
+				<li PriceTag="Trade">				<!-- 商人 -->
+					<BuyPrice Value="5000" />
+					<SalePrice Value="1000" />
+				</li>
+				<li PriceTag="Auction">				<!-- 拍卖 -->
+					<BuyPrice Value="2000" />
+					<SalePrice Value="0" />
+				</li>
+			</Prices>
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+			<Elixir>
+				<Lingering>1</Lingering>
+				<GodSoulCount>10</GodSoulCount>
+				<Fesistance>0</Fesistance>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>2400</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LotusPetal" count = "9"/>
+					<Item name = "Item_LotusFlower" count = "2"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_SkillLvDrug" Parent="DanBase">
+		<ThingName>五莲洗髓丹</ThingName>
+		<TexPath>Spr\Object\Xisui.png</TexPath>
+		<Desc>取五行莲花各一熔炼后形成的至宝灵丹，服用能够立即将五维及所有技能提升至满级。一生仅可服用一次。</Desc>	
+		<Rate>12</Rate>
+		<Beauty>15</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+			<Elixir>
+				<Modifier>Dan_SkillLvMax</Modifier>
+				<Fesistance>0</Fesistance>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>2400</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LotusFlower_Jin" count = "1"/>
+					<Item name = "Item_LotusFlower_Mu" count = "1"/>
+					<Item name = "Item_LotusFlower_Shui" count = "1"/>
+					<Item name = "Item_LotusFlower_Huo" count = "1"/>
+					<Item name = "Item_LotusFlower_Tu" count = "1"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+    <Ling>
+			<AddionLing>0</AddionLing>
+			<AddionRadius>1</AddionRadius>
+			<AddionFailing>0</AddionFailing>
+			<AddionFailRadius>0</AddionFailRadius>
+			
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>0</Accommodate>
+		</Ling>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>   
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_LLD" Parent="DanBase">
+		<ThingName>莲芝御风丹</ThingName>
+		<TexPath>Spr\Object\Lilian.png</TexPath>
+		<Desc>水莲与水灵芝共同炼制，可使人明悟川流不息之真意，增加历练飞行速度。一生仅可服用一次。可炼制为法宝。</Desc>
+		<Rate>10</Rate>	
+		<Beauty>15</Beauty>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Dan">
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+	        <Food>
+                <EatDirectable>1</EatDirectable>
+                <PracticeNutrition>1</PracticeNutrition>
+		    </Food>
+			<Elixir>
+				<Modifier>Dan_LLD</Modifier>
+				<Fesistance>0</Fesistance>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>2400</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LotusFlower_Shui" count = "1"/>
+					<Item name = "Item_WaterLucidum" count = "10"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>Shui</Kind>
+			<Value>0</Value> 
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_Byld" Parent="DanBase">
+		<ThingName>本源莲心丹</ThingName>
+		<TexPath>Spr\Object\Benyuan.png</TexPath>
+		<Desc>木主生发，木莲与灵晶合炼，助修仙根基牢固。服用可从根本上增加灵气20000点，寿命千年，大量参悟，突破御器、法术、护体、阵法技能20级。一生仅可服用一次。可炼制为法宝。</Desc>
+		<Rate>15</Rate>	
+		<Beauty>15</Beauty>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Dan">
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+	        <Food>
+                <EatDirectable>1</EatDirectable>
+                <PracticeNutrition>1000000</PracticeNutrition>
+		    </Food>
+			<Elixir>
+				<TreeExp>1000000</TreeExp>
+				<Modifier>Dan_Byld</Modifier>
+				<Fesistance>0</Fesistance>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>2400</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LotusFlower_Mu" count = "1"/>
+					<Item name = "Item_LingCrystal" count = "500"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>Mu</Kind>
+			<Value>0</Value> 
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_Qianli" Parent="DanBase">
+		<ThingName>潜云莲修丸</ThingName>
+		<TexPath>Spr\Object\Qianli.png</TexPath>
+		<Desc>土为根基，与地母灵液合炼，增加后天潜力与修炼速度。一生仅可服用一次。可炼制为法宝。</Desc>
+		<Rate>12</Rate>	
+		<Beauty>15</Beauty>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Dan">
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+	        <Food>
+                <EatDirectable>1</EatDirectable>
+                <PracticeNutrition>10</PracticeNutrition>
+		    </Food>
+			<Elixir>
+				<Modifier>Dan_Qianli</Modifier>
+				<Fesistance>0</Fesistance>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>2400</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LotusFlower_Tu" count = "1"/>
+					<Item name = "Item_EarthEssence" count = "5"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>Tu</Kind>
+			<Value>0</Value> 
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_Learn" Parent="DanBase">
+		<ThingName>莲心见性丸</ThingName>
+		<TexPath>Spr\Object\Xuexi.png</TexPath>
+		<Desc>金主攻伐，金莲与水灵芝合炼，寓生生不息学无止境，提高学习效率。一生仅可服用一次。可炼制为法宝。</Desc>
+		<Rate>11</Rate>	
+		<Beauty>15</Beauty>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Dan">
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+	        <Food>
+                <EatDirectable>1</EatDirectable>
+                <PracticeNutrition>10</PracticeNutrition>
+		    </Food>
+			<Elixir>
+				<Modifier>Dan_Learn</Modifier>
+				<Fesistance>0</Fesistance>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>2400</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LotusFlower_Jin" count = "1"/>
+					<Item name = "Item_WaterLucidum" count = "20"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>Jin</Kind>
+			<Value>0</Value> 
+		</Element>
+	</ThingDef>
+	
+		<ThingDef Type="Item" Name="Item_Dan_Digest" Parent="DanBase">
+		<ThingName>莲台琴心丸</ThingName>
+		<TexPath>Spr\Object\Jingyuan.png</TexPath>
+		<Desc>火主烹调，火莲与邪脉血泉合炼后可去其煞性，提高身体产生精元的能力，增加饱食度消耗速度，提高精元转化率。一生仅可服用一次。可炼制为法宝。</Desc>
+		<Rate>10</Rate>	
+		<Beauty>15</Beauty>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Dan">
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+		</PhysicalLables>
+	        <Food>
+                <EatDirectable>1</EatDirectable>
+                <PracticeNutrition>10</PracticeNutrition>
+		    </Food>
+			<Elixir>
+				<Modifier>Dan_Digest</Modifier>
+				<Fesistance>0</Fesistance>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>2400</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LotusFlower_Huo" count = "1"/>
+					<Item name = "Item_EarthEssence1" count = "10"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>Huo</Kind>
+			<Value>0</Value> 
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_evth_zihmdmo" Parent="DanBase">	<!--  -->
+		<MaxStack>0</MaxStack>
+		<ThingName>遮天莲</ThingName>										<!--  -->
+		<TexPath>Spr\Object\Zhetianlian.png</TexPath>
+		<Desc>将极阴极阳莲花合二为一模拟天地混沌，可遮蔽天道，避过真仙之劫，以真仙之身继续留存下界历练。一生仅可服用一次。可炼制为法宝。</Desc>										<!--  -->
+		<Rate>18</Rate>
+		<Beauty>30</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<Prices>
+				<TalkType>1</TalkType>
+				<BaseCount>1</BaseCount>
+				<li PriceTag="School">				<!-- 门派 -->
+					<BuyPrice Value="5000" FriendPoint="5"/>
+					<SalePrice Value="1000" />
+				</li>
+				<li PriceTag="Trade">				<!-- 商人 -->
+					<BuyPrice Value="5000" />
+					<SalePrice Value="1000" />
+				</li>
+				<li PriceTag="Auction">				<!-- 拍卖 -->
+					<BuyPrice Value="2000" />
+					<SalePrice Value="0" />
+				</li>
+			</Prices>
+		<PhysicalLables>
+			<li>PhysicalLables_SuTing</li>
+			<li>GreatThing_Attack</li>
+		</PhysicalLables>
+			<Elixir>
+				<Modifier>DAN_AND_EV_zihmdmo</Modifier>						<!--  -->
+				<Ling>1000</Ling>
+				<Fesistance>0</Fesistance>
+			</Elixir>
+			<Equip>
+				<ToolModifier>DAN_AND_EV_zihmdmo</ToolModifier>
+			</Equip> 
+			<BeMade>
+				<WorkToMake>5400</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LotusFlower_Yang" count = "1"/>
+					<Item name = "Item_LotusFlower_Yin" count = "1"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value>
+		</Element>
+		<Light>
+			<Value>15</Value>
+			<Failing>0.8</Failing>
+			<FailRadius>0</FailRadius>
+			<Radius>1</Radius>
+			<Color>62F8FFFF</Color>
+		</Light>
+	</ThingDef>
+	
+		<ThingDef Type="Item" Name="Item_Dan_Zaohua" Parent="DanBase">
+		<MaxStack>1</MaxStack>
+		<ThingName>造化神莲</ThingName>
+		<TexPath>Spr\Object\Zaohua.png</TexPath>
+		<Desc>将五行莲花与灵仙莲之精华合炼成一，具有去腐生肌的无上疗效，只要还有一口气在，就可以从阎王手中拉回来（弥留不可用），疗效持续10天。可炼制为法宝。</Desc>	
+		<Rate>18</Rate>	
+		<Beauty>30</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<Prices>
+				<TalkType>1</TalkType>
+				<BaseCount>1</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="3000" FriendPoint="2"/>
+					<SalePrice Value="600" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="5000" />
+					<SalePrice Value="600" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="1500" />
+					<SalePrice Value="0" />
+				</li>
+			</Prices>
+			<PhysicalLables>
+				<li>PhysicalLables_SuTing</li>
+				<li>GreatThing_Attack</li>
+			</PhysicalLables>
+			<Elixir>
+				<RecoveryLable>
+					<li>Dfood</li>
+					<li>None</li>
+					<li>OldScar</li>
+					<li>Jin</li>
+					<li>Mu</li>
+					<li>Shui</li>
+					<li>Huo</li>
+					<li>Tu</li>
+					<li>Ling</li>
+				</RecoveryLable>
+				<RecoveryValue>1000</RecoveryValue>
+				<RecoveryDuration>0.99</RecoveryDuration>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>1000</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LotusFlower" count = "1"/>
+					<Item name = "Item_LotusFlower_Jin" count = "1"/>
+					<Item name = "Item_LotusFlower_Mu" count = "1"/>
+					<Item name = "Item_LotusFlower_Shui" count = "1"/>
+					<Item name = "Item_LotusFlower_Huo" count = "1"/>
+					<Item name = "Item_LotusFlower_Tu" count = "1"/>
+				</CostItems>
+			</BeMade> 
+			<DevourDatas>
+				<li Name="Item_BodyPractice_XianDaoJingHua" Count="1" Rate="1"/>
+				<li Name="Item_BodyPractice_XianDaoJingHua" Count="1" Rate="0.5"/>
+				<li Name="Item_BodyPractice_XianDaoJingHua" Count="1" Rate="0.25"/>
+				<li Name="Item_BodyPractice_ShengMingLv2" Count="1" Rate="1"/>
+				<li Name="Item_BodyPractice_ShengMingLv2" Count="1" Rate="0.5"/>
+				<li Name="Item_BodyPractice_ShengMingLv2" Count="1" Rate="0.25"/>
+				<li Name="Item_BodyPractice_ShengMingLv3" Count="1" Rate="0.1"/>
+			</DevourDatas> 
+		</Item>
+		<Ling>
+			<AddionLing>90</AddionLing>
+		</Ling>
+		<Light>
+			<Value>10</Value>
+			<Failing>0.8</Failing>
+			<FailRadius>1</FailRadius>
+			<Radius>3</Radius>
+			<Color>FFAE00FF</Color>
+		</Light>
+		<Element>
+			<Kind>None</Kind>
+			<Value>25</Value> 
+		</Element>
+	</ThingDef>
+	
+
+
+</List></ThingDefs>

@@ -1,0 +1,64 @@
+﻿<SpecialNames><List>
+	<SpecialItem Name="Item_LotusSeedSoup">
+		<Item_BoarMeat>
+			<li Name="猪骨莲子羹" Desc=""/>
+			<li Name="猪肉莲子羹" Desc=""/>
+		</Item_BoarMeat>
+		<Item_ChickenMeat>
+			<li Name="鸡肉莲子羹" Desc=""/>
+			<li Name="鸡翅莲子羹" Desc=""/>
+			<li Name="鸡丝莲子羹" Desc=""/>
+		</Item_ChickenMeat>
+		<Item_Beef>
+			<li Name="牛肉莲子羹" Desc=""/>
+			<li Name="牛骨莲子羹" Desc=""/>
+		</Item_Beef>
+		<Item_RabbitMeat>
+			<li Name="兔肉莲子羹" Desc=""/>
+		</Item_RabbitMeat>
+		<Item_WolfMeat>
+			<li Name="狼肉莲子羹" Desc=""/>
+			<li Name="狼排莲子羹" Desc=""/>
+			<li Name="狼腿莲子羹" Desc=""/>
+		</Item_WolfMeat>
+		<Item_FishMeat>
+			<li Name="鱼肉莲子羹" Desc=""/>
+		</Item_FishMeat>
+		<Item_SnakeMeat>
+			<li Name="蛇肉莲子羹" Desc=""/>
+			<li Name="蛇皮莲子羹" Desc=""/>
+		</Item_SnakeMeat>
+		<Item_FrogMeat>
+			<li Name="田鸡莲子羹" Desc=""/>
+		</Item_FrogMeat>
+		<Item_TurtleMeat>
+			<li Name="龟肉莲子羹" Desc=""/>
+			<li Name="甲鱼莲子羹" Desc=""/>
+		</Item_TurtleMeat>
+		<Item_BearMeat>
+			<li Name="熊肉莲子羹" Desc=""/>
+			<li Name="熊掌莲子羹" Desc=""/>
+			<li Name="熊胆莲子羹" Desc=""/>
+		</Item_BearMeat>
+		<Item_Flour>
+			<li Name="莲子担担面" Desc=""/>
+			<li Name="莲子打卤面" Desc=""/>
+			<li Name="莲子清汤面" Desc=""/>
+		</Item_Flour>
+		<Item_Mushroom>
+			<li Name="莲子蘑菇汤" Desc=""/>
+			<li Name="莲子炒蘑菇" Desc=""/>
+		</Item_Mushroom>
+		<Item_Lotusroot>
+			<li Name="莲子炒莲藕" Desc=""/>
+			<li Name="莲藕莲子汤" Desc=""/>
+			<li Name="拔丝莲子藕" Desc=""/>
+		</Item_Lotusroot>
+		<Item_Pear>
+			<li Name="雪梨炖莲子" Desc=""/>
+			<li Name="莲子梨盅饭" Desc=""/>
+			<li Name="莲子秋梨汤" Desc=""/>
+		</Item_Pear>
+	</SpecialItem>
+
+</List></SpecialNames>
